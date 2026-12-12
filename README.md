@@ -29,7 +29,7 @@ I’m interested in exploring how finance, data analytics and technology come to
 - AI Applications in Business
 
 ### 🤝 Let's Connect
-- LinkedIn: [Mithun M P](www.linkedin.com/in/mithun-mp)
+- LinkedIn: (www.linkedin.com/in/mithun-mp)
 - GitHub: [@mithuuu-zodiac](https://github.com/mithuuu-zodiac)
 
 ---
